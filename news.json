@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "bdb46340-145d-445e-bceb-5af850d91ae5",
+      "title": "Next meeting",
+      "date": "2026-12-07 19:30",
+      "summary": "Catch up",
+      "body": [
+        "Pre Christmas get together!\nTo hear about what has been happening and to think about actions for next year.  Please bring any ideas."
+      ],
+      "imageUrl": "",
+      "imageAlt": ""
+    },
+    {
       "id": "5916afc1-afdd-447d-a55a-94bb8153e40f",
       "title": "Log-piles",
       "date": "2026-11-22 12:00",
